@@ -1,0 +1,65 @@
+.container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    
+}
+.container-1{
+    height: 100vh;
+    width: 50%;
+    background: url(../../../public/assest/tumblr_6962b8cda8ab9fde9f17a0cd0edd41f4_4f8ee54c_1280.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.container-2{
+    height: 100vh;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    margin-top: 10px;
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+.forms{
+    height: 70%;
+    width: 60%;
+    box-shadow: 0 0 14px 1px black;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+.forms .inpCn{
+    width: 100%;
+    outline: none;
+    border: none;
+}
+.inppp{
+    margin-bottom: 25px;
+}
+.forms .inpCnn{
+    width: 100%;
+    height: 25px;
+}
+#inpt{
+    border-bottom: 2px solid black;
+    width: 80%;
+    line-height: 0;
+}
+.inp{
+    width: 80%;
+}
+
+#inptt{
+    width: 80%;
+    margin-top: 20px;
+}
+
+.sgnup{
+    display: flex;
+    justify-content: center;
+}

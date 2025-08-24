@@ -1,0 +1,33 @@
+.navContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    background-color: rgb(5, 5, 35);
+    padding: 0 15px;
+}
+.liContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: bisque;
+}
+.liContainer li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: rgba(80, 80, 80, 0.898);
+}
+li a:hover{
+    text-decoration: none;
+    color: rgba(206, 182, 158, 0.472);
+}
+.Container{
+    display: flex;
+    gap: 5px;
+}
+.heading{
+    font-size: 25px;
+}

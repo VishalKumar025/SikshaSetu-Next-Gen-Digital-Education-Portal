@@ -1,0 +1,77 @@
+{
+    "course":[
+         {
+    "id": 1,
+    "title": "Java Full Stack Development",
+    "description": "Learn Java, Spring Boot, Hibernate, and React for full stack development.",
+    "price": 4999,
+    "duration": "3 Months",
+    "instructor": "John Doe",
+    "rating": 4.7,
+    "image": "https://via.placeholder.com/300x200?text=Java+Full+Stack"
+  },
+  {
+    "id": 2,
+    "title": "React.js Frontend Development",
+    "description": "Master modern frontend development using React.js, Hooks, and Redux.",
+    "price": 2999,
+    "duration": "1.5 Months",
+    "instructor": "Jane Smith",
+    "rating": 4.5,
+    "image": "https://via.placeholder.com/300x200?text=React+Development"
+  },
+  {
+    "id": 3,
+    "title": "Python for Data Science",
+    "description": "Data analysis, visualization, and machine learning with Python.",
+    "price": 3999,
+    "duration": "2 Months",
+    "instructor": "Alex Johnson",
+    "rating": 4.8,
+    "image": "https://via.placeholder.com/300x200?text=Python+Data+Science"
+  },
+  {
+    "id": 4,
+    "title": "Cybersecurity Basics",
+    "description": "Understand cybersecurity fundamentals and protect systems from threats.",
+    "price": 2499,
+    "duration": "1 Month",
+    "instructor": "Maria Lee",
+    "rating": 4.6,
+    "image": "https://via.placeholder.com/300x200?text=Cybersecurity"
+  }
+    ],
+    "credentials":[
+      {
+    "id": 1,
+    "username": "john_doe",
+    "email": "john@example.com",
+    "password": "password123",
+    "role": "student"
+  },
+  {
+    "id": 2,
+    "username": "jane_smith",
+    "email": "jane@example.com",
+    "password": "securepass",
+    "role": "instructor"
+  },
+  {
+    "id": 3,
+    "username": "alex_admin",
+    "email": "admin@example.com",
+    "password": "admin@123",
+    "role": "admin"
+  },
+  {
+    "id": 4,
+    "username": "maria_lee",
+    "email": "maria@example.com",
+    "password": "mypass456",
+    "role": "student"
+  }
+    ],
+    "cart":[
+
+    ]
+}

@@ -1,0 +1,92 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+.sec-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background: url("../../../public/assest/1754682307692.jpg") center/cover no-repeat; /* First image as base */
+  overflow: hidden;
+}
+
+/* Slides above background */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  animation: fade 20s infinite;
+}
+
+/* Images */
+.slide:nth-child(1) { background-image: url("../../../public/assest/1754682423003.jpg"); animation-delay: 0s; }
+.slide:nth-child(2) { background-image: url("../../../public/assest/1754682503285.jpg"); animation-delay: 5s; }
+.slide:nth-child(3) { background-image: url("../../../public/assest/1754682307692.jpg"); animation-delay: 10s; }
+.slide:nth-child(4) { background-image: url("../../../public/assest/lord-shiva-against-himalayan-landscape_789916-6611.avif"); animation-delay: 15s; }
+
+@keyframes fade {
+  0% { opacity: 0.2; }
+  20% { opacity: 0.2; }
+  25% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+    #ccontainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      animation: bgShift 5s infinite alternate;
+    }
+
+    @keyframes bgShift {
+      0% {
+        background: linear-gradient(120deg, #1a1a40, #000000);
+      }
+      100% {
+        background: linear-gradient(120deg, #000000, #1a1a40);
+      }
+    }
+
+    h1 {
+      font-size: 3rem;
+      z-index: 1;
+      text-align: center;
+      text-shadow: 0 0 10px #ffd700;
+      position: relative;
+    }
+
+    .buttons{
+      background: linear-gradient(120deg, #1a1a40, #000000);
+      font-size: 1rem;
+      padding: 5px 20px;
+      font-weight: bolder;
+      animation: btShift 5s infinite alternate;
+      border: #000000;
+      box-shadow: 0 0 10px 2px grey;
+    }
+    @keyframes btShift {
+      0% {
+        background: linear-gradient(120deg, #1a1a40, #000000);
+      }
+      100% {
+        background: linear-gradient(120deg, #000000, #1a1a40);
+      }
+    }
+    .buttonss:hover{
+      color: rgba(207, 207, 207, 0.733);
+    }
+    .buttonss{
+      text-decoration: none;
+      color: bisque;
+    }

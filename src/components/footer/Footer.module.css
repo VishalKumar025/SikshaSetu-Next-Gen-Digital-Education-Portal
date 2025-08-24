@@ -1,0 +1,7 @@
+.secContainer{
+    background-color: rgb(5, 5, 35);
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+}

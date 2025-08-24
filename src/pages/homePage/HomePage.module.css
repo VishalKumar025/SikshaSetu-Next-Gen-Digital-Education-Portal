@@ -1,0 +1,13 @@
+
+.sec-container {
+  background-color: black;
+  /* background: url("../../../public/assest/Picsart_25-08-13_21-43-37-549.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; */
+  /* opacity: 0.1; */
+  width: 100%;
+  height: 1000vh;
+  overflow: hidden;
+  color: bisque;
+}
