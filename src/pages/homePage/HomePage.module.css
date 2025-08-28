@@ -1,13 +1,109 @@
 
 .sec-container {
   background-color: black;
-  /* background: url("../../../public/assest/Picsart_25-08-13_21-43-37-549.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover; */
-  /* opacity: 0.1; */
   width: 100%;
-  height: 1000vh;
-  overflow: hidden;
   color: bisque;
 }
+.div-container{
+  width: 100%;
+  height: 81.50vh;
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.div-design{
+  width: 50%;
+  height: 100%;
+  background-color: white;
+}
+.div-img-cnt{
+  width: 50%;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.div-img{
+  width: 90%;
+  height: 90%;
+  background: url(../../../public/assest/ai-generated-9004087_1280.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.div-design-cont{
+  width: 50%;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.div-img-1{
+  width: 50%;
+  height: 50%;
+  background: url(../../../public/assest/16fb7783377068b410d5d220475e046e.gif);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.div-container .div-design-cont span{
+  color: black;
+}
+
+
+
+
+
+        .div-anim-1{
+          position: absolute;
+          top: 90px;
+        }
+        .div-anim{
+            align-items: center;
+            justify-content: center;
+            height: 80vh;
+            width: 100%;
+            overflow: hidden;
+            font-size: 80px;
+        }
+        .div-anim h1 span{
+            position: relative;
+            display: inline-block;
+            font-weight: bold;
+            color: white;
+            animation: bounce 1s ease infinite alternate;
+            padding-top: 50px;
+          }
+        .div-anim h1 span:nth-child(2){
+            animation-delay: 0.1s;
+        }
+        .div-anim h1 span:nth-child(3){
+            animation-delay: 0.2s;
+        }
+        .div-anim h1 span:nth-child(4){
+            animation-delay: 0.3s;
+        }
+        .div-anim h1 span:nth-child(5){
+            animation-delay: 0.4s;
+        }
+        .div-anim h1 span:nth-child(6){
+            animation-delay: 0.5s;
+        }
+        .div-anim h1 span:nth-child(7){
+            animation-delay: 0.6s;
+        }
+        .div-anim h1 span:nth-child(8){
+            animation-delay: 0.8s;
+        }
+        @keyframes bounce{
+            0%, 100% {
+                top: 0;
+            }
+            50% {
+                top: -30px;
+                text-shadow: 0 1px 0 #ccc, 0 3px 5px rgba(0,0,0,0.5);
+            }
+        }

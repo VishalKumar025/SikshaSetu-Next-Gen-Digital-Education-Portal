@@ -27,7 +27,11 @@ li a:hover{
 .Container{
     display: flex;
     gap: 5px;
+    color: bisque;
+    text-shadow: 0 0 10px #ffd700;
 }
 .heading{
     font-size: 25px;
+    color: bisque;
+    text-shadow: 0 0 10px #ffd700;
 }

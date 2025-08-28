@@ -1,18 +1,33 @@
 import React from 'react'
-import { Outlet } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 import style from './HomePage.module.css'
-import NavBar from '../../components/NavBar/NavBar';
-import Footer from '../../components/footer/Footer';
+
 
 const HomePage = () => {
+  const location=useLocation();
+  const isHome=location.pathname==="/home";
   return (
-    <section className={style["sec-container"]}>
-      <NavBar/>
-      <Outlet/>
-      hello bro, i'm mr vihaan
-      <Footer/>
+    <>
 
-    </section>
+      {isHome ? (<section className={style["sec-container"]}>
+        <div className={style["div-container"]}>
+          <div className={style["div-design-cont"]}>
+            <div className={style["div-anim-1"]}><div className={style["div-anim"]}><h1><span>W</span><span>E</span><span>L</span><span>C</span><span>O</span><span>M</span><span>E</span><span>!</span><span>🤓</span><span>🤓</span></h1></div></div>
+            <div className={style["div-img-1"]}>
+
+            </div>
+          </div>
+          <div className={style["div-img-cnt"]}>
+            <div className={style["div-img"]}>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      ):(
+      <Outlet/>
+      )}
+    </>
   )
 }
 

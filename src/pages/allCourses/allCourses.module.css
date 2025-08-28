@@ -1,0 +1,46 @@
+.sec-container{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 50px;      
+    justify-content: center; 
+    padding: 20px;
+    background-color: black;
+}
+.allCoursesContainer{
+    border:2px solid rgba(80, 80, 80, 0.898);
+    width: 280px;
+    background-color: rgb(9, 9, 39);
+    color: bisque;
+    line-height: 1.5;
+    transition: transform 0.3s ease-in;
+}
+.allCoursesContainer:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 0 9px 1px;
+}
+.allCoursesContainer .div-img{
+    display: flex;
+    justify-content: center;
+    transition: transform 0.3s ease-in;
+    margin-top: 5px;
+}
+.allCoursesContainer .div-img:hover{
+        transform: translateY(-5px);
+}
+
+.allCoursesContainer .spn_heading{
+    font-weight: bolder;
+    padding-left: 7px;
+}
+.allCoursesContainer .btns{
+    display: flex;
+    justify-content: space-around;
+}
+.allCoursesContainer .btns .btn-1{
+    cursor: pointer;
+    margin: 20px;
+    padding: 7px 14px;
+    color: white;
+    background-color: rgba(80, 80, 80, 0.898);
+    border: 2px solid black;
+}
